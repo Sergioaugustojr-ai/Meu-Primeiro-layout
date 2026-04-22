@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  overflow-x: hidden;
+}
+/* HEADER */
+header {
+  background: linear-gradient(
+    220deg,
+    rgba(63, 94, 251, 1) 10%,
+    rgba(168, 64, 199, 1) 47%
+  );
+  padding: 1rem;
+}
+
+.text-1 {
+  margin: 0 0 0 15rem;
+  padding: 1rem;
+}
+
+h1 {
+  color: #fefefe;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+h2 {
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+h6 a {
+  color: blue;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+h6 a:hover {
+  text-decoration: underline;
+  color: #a6a6a6;
+  transition: 0.4s;
+}
+
+/* LOGIN-INPUT */
+.box-login {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10rem;
+  width: 100%;
+  margin-top: 5rem;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.input {
+  width: 350px;
+  height: 40px;
+  border-radius: 4px;
+  border: 1px solid #a6a6a6;
+  background: transparent;
+  padding: 10px 10px;
+  font-size: 15px;
+}
+
+.login button {
+  width: 300px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+  background: #8A2BE2;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.login button:hover {
+  cursor: pointer;
+  background: #f0f0f2;
+  transition: 0.4s;
+  opacity: 3;  
+}
+
+/* BOTOES SOCIAL-MIDIA */
+.social {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+.social p {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.midia-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 2rem;
+    gap: 3rem;
+}
+
+.midia-button button {
+    width: 250px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+ .face {
+    background-color: #1a59b0;
+    border: 1px solid #1a59b0;
+    color: white;
+ }
+
+ .google {
+    background-color: #ffffff;
+    border: 1px solid #868d93;
+ }
+
+.face:hover {
+    background-color: #f0f0f2;
+    color: #12090b;
+    transition: 0.6s;
+}
+
+.google:hover {
+    background-color: #f0f0f2;
+    transition: 0.6s;
+}
+
+.footer-card {
+  text-align: center;
+  margin-top: 8rem;
+  width: 100%;
+}
