@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
@@ -24,10 +24,10 @@
     <main>
         <!--LOGIN-INPUT-->
         <section class="box-login">
-            <form class="login">
+            <form class="login" method="post" onsubmit="return login(event)">
                 <h2>Já Sou Cliente</h2>
-                <input type="text" class="input" placeholder="E-mail" required>
-                <input type="password" class="input" placeholder="Senha" required>
+                <input type="text" class="input" id="loginemail" placeholder="E-mail" required>
+                <input type="password" class="input" id="loginsenha" placeholder="Senha" required>
 
                 <h6><a href="">Esqueci Minha Senha</a></h6>
                 <button type="submit">Acessar Conta</button>
@@ -35,7 +35,7 @@
 
             <form class="login">
                 <h2>Crie sua Conta</h2>
-                <input type="text" class="input" placeholder="Informe Seu E-mail" required>
+                <input type="text" class="input"  placeholder="Informe Seu E-mail" required>
                 <button type="submit">Criar Conta</button>
             </form>
         </section>
@@ -59,6 +59,7 @@
             Fotos meramente ilustrativas. Copyright © 2003-2026 - Megatenis.com.br. Todos os direitos reservados.
             SBF COMERCIO DE PRODUTOS ESPORTIVOS S.A.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
